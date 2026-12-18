@@ -1,0 +1,50 @@
+name: Foresight 要闻 · 每日自动生成
+
+# 北京时间工作日 12:30 = UTC 04:30（DeepSeek 空闲时段，半价；A股上午已收盘，财经数据完整）
+on:
+  schedule:
+    - cron: '30 4 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-news
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 设置 Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 1/4 抓取候选
+        run: node scripts/collect.mjs
+
+      - name: 2/4 生成判断计划（DeepSeek）
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: node scripts/generate.mjs
+
+      - name: 3/4 回填落盘并校验
+        run: node scripts/apply-day.mjs
+
+      - name: 4/4 提交并推送
+        run: |
+          git config user.name "BRETT"
+          git config user.email "foresightchina@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "无变化，跳过提交"
+          else
+            git commit -m "chore: 自动生成 $(date -u -d '+8 hours' +%F) 期要闻"
+            git push
+          fi

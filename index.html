@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Foresight 每日要闻 · 世界 / 中国 / 财经 / 石油 / 石油焦</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0;}
+  :root{
+    --bg:#f2f4f7;
+    --card:#ffffff;
+    --ink:#161c26;
+    --ink2:#4b5666;
+    --ink3:#7d8797;
+    --line:#e3e7ee;
+    --navy:#17324f;
+    --blue:#2f6fd0;
+    --red:#c0392b;
+    --amber:#a8761c;
+    --teal:#1f6f70;
+    --violet:#5f4a9e;
+  }
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    font-size:15px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px 80px;}
+
+  /* Header */
+  header{
+    background:var(--navy);
+    color:#fff;
+    padding:26px 0 22px;
+    position:sticky;top:0;z-index:50;
+    box-shadow:0 2px 14px rgba(23,50,79,.18);
+  }
+  header .wrap{padding-bottom:0;}
+  .brandline{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;}
+  .brand h1{font-size:23px;font-weight:700;letter-spacing:.5px;}
+  .brand .sub{font-size:12px;color:#9db1cb;letter-spacing:1.5px;margin-top:5px;}
+  .dateselect{
+    background:rgba(255,255,255,.10);
+    border:1px solid rgba(255,255,255,.22);
+    color:#fff;border-radius:7px;
+    padding:8px 12px;font-size:13px;
+    font-family:inherit;cursor:pointer;
+    outline:none;
+  }
+  .dateselect:hover{background:rgba(255,255,255,.18);}
+  .dateselect option{background:#17324f;color:#fff;}
+  .stamp{font-size:11.5px;color:#8ea6c4;margin-top:10px;}
+
+  /* Tabs */
+  nav.tabs{
+    display:flex;gap:6px;overflow-x:auto;
+    margin-top:18px;padding-bottom:2px;
+    scrollbar-width:none;
+  }
+  nav.tabs::-webkit-scrollbar{display:none;}
+  nav.tabs button{
+    flex:0 0 auto;
+    background:transparent;border:0;
+    color:#a9bdd6;font-family:inherit;
+    font-size:13.5px;font-weight:500;
+    padding:8px 14px;border-radius:6px;
+    cursor:pointer;white-space:nowrap;
+    transition:.16s;
+  }
+  nav.tabs button:hover{color:#fff;background:rgba(255,255,255,.08);}
+  nav.tabs button.on{background:#fff;color:var(--navy);font-weight:600;}
+
+  /* Panels */
+  .panel{display:none;animation:fade .25s ease;}
+  .panel.on{display:block;}
+  @keyframes fade{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:none;}}
+
+  .sechead{display:flex;align-items:center;gap:10px;margin:28px 0 16px;}
+  .sechead .bar{width:4px;height:20px;border-radius:2px;background:var(--blue);}
+  .sechead h2{font-size:19px;font-weight:700;color:var(--navy);}
+  .sechead .cnt{font-size:12px;color:var(--ink3);font-weight:400;margin-left:2px;}
+
+  /* News card */
+  .item{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:9px;
+    padding:16px 18px;
+    margin-bottom:10px;
+    transition:.16s;
+  }
+  .item:hover{border-color:#c9d6e6;box-shadow:0 3px 12px rgba(23,50,79,.07);}
+  .item .top{display:flex;gap:11px;align-items:flex-start;}
+  .num{
+    flex:0 0 auto;
+    font-size:12px;font-weight:700;
+    color:#fff;background:#8fa3bb;
+    min-width:22px;height:22px;line-height:22px;
+    text-align:center;border-radius:5px;
+    margin-top:2px;
+    font-variant-numeric:tabular-nums;
+  }
+  .item h3{font-size:15.5px;font-weight:600;line-height:1.5;color:var(--ink);}
+  .item p{font-size:13.5px;color:var(--ink2);line-height:1.72;margin-top:7px;padding-left:33px;}
+  .src{
+    padding-left:33px;margin-top:9px;
+  }
+  .src a{
+    display:inline-block;
+    font-size:12px;color:var(--blue);
+    text-decoration:none;
+    border-bottom:1px solid rgba(47,111,208,.3);
+    padding-bottom:1px;
+  }
+  .src a:hover{border-bottom-color:var(--blue);}
+
+  /* Highlights */
+  .lead{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-left:4px solid var(--navy);
+    border-radius:9px;
+    padding:20px 22px;
+    margin-top:26px;
+  }
+  .lead h2{font-size:16px;font-weight:700;color:var(--navy);margin-bottom:14px;}
+  .lead .k{
+    display:flex;gap:10px;margin-bottom:16px;
+  }
+  .lead .k:last-child{margin-bottom:0;}
+  .lead .k .kn{
+    flex:0 0 auto;width:20px;height:20px;
+    background:var(--navy);color:#fff;
+    font-size:11px;font-weight:700;
+    line-height:20px;text-align:center;border-radius:50%;
+    margin-top:3px;
+  }
+  .lead .k .kt{font-size:13.5px;line-height:1.75;color:var(--ink2);}
+  .lead .k .kt b{color:var(--ink);}
+
+  /* Glance */
+  .glance{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px;}
+  @media(max-width:640px){.glance{grid-template-columns:1fr;}}
+  .gl{
+    background:var(--card);border:1px solid var(--line);
+    border-radius:9px;padding:14px 16px;
+  }
+  .gl .gt{
+    font-size:12px;font-weight:700;letter-spacing:.6px;
+    color:var(--ink3);margin-bottom:9px;
+    display:flex;align-items:center;gap:6px;
+  }
+  .gl .gt i{width:7px;height:7px;border-radius:50%;display:inline-block;}
+  .gl ul{list-style:none;}
+  .gl li{
+    font-size:13px;color:var(--ink2);line-height:1.55;
+    padding-left:13px;position:relative;margin-bottom:6px;
+  }
+  .gl li:last-child{margin-bottom:0;}
+  .gl li:before{
+    content:"";position:absolute;left:0;top:8px;
+    width:4px;height:4px;border-radius:50%;background:#c2ccda;
+  }
+
+  .autotag{
+    display:inline-flex;align-items:center;gap:4px;
+    margin-left:8px;padding:1px 7px;border-radius:20px;
+    font-size:10.5px;letter-spacing:.4px;
+    color:#1f6f70;background:rgba(31,111,112,.09);
+    border:1px solid rgba(31,111,112,.22);
+    vertical-align:middle;
+  }
+
+  footer{
+    margin-top:34px;padding-top:18px;
+    border-top:1px solid var(--line);
+    font-size:11.5px;color:var(--ink3);line-height:1.8;
+  }
+  .fsign{
+    margin-top:12px;padding-top:12px;
+    border-top:1px dashed var(--line);
+    display:flex;align-items:center;gap:9px;flex-wrap:wrap;
+    font-size:11.5px;color:var(--ink3);letter-spacing:.3px;
+  }
+  .fsign .mark{
+    color:var(--navy);font-weight:700;
+    letter-spacing:1.6px;font-size:12px;
+  }
+  .fsign .sep{
+    width:1px;height:11px;background:var(--line);display:inline-block;
+  }
+  .empty{padding:60px 20px;text-align:center;color:var(--ink3);font-size:14px;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brandline">
+      <div class="brand">
+        <h1>Foresight 每日要闻</h1>
+        <div class="sub">世界 · 中国 · 财经 · 石油 · 石油焦</div>
+      </div>
+      <select class="dateselect" id="datePick" aria-label="选择日期"></select>
+    </div>
+    <div class="stamp"><span id="stamp"></span><span class="autotag" id="autoTag" style="display:none">自动更新</span></div>
+    <nav class="tabs" id="tabs"></nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <div id="panels"></div>
+  <footer>
+    每日 09:00（北京时间）自动更新，所有链接指向原始信源，内容不构成投资建议。<br>
+    每个板块 10 条 ｜ 历史日期可从右上角切换
+    <div class="fsign">
+      <span class="mark">© 2026 BRETT</span>
+      <span class="sep"></span>
+      <span>个人授权制作</span>
+    </div>
+  </footer>
+</div>
+
+<script>
+/* ==========================================================
+   数据区已外置到 data/ 目录：
+   - data/index.json          日期索引（最新在前）
+   - data/days/YYYY-MM-DD.json 每天的正文
+   本页只负责渲染；打开时只拉索引 + 当天一份（约 38 KB）。
+   ========================================================== */
+function boot(meta, initial){
+  const datePick = document.getElementById('datePick');
+  const tabsEl   = document.getElementById('tabs');
+  const panelsEl = document.getElementById('panels');
+  const stampEl  = document.getElementById('stamp');
+  const WD = ['周日','周一','周二','周三','周四','周五','周六'];
+
+  if(!meta.length || !initial){
+    panelsEl.innerHTML = '<div class="empty">暂无数据。</div>';
+    return;
+  }
+
+  let current = initial;
+  let active = 'lead';
+
+  meta.forEach(d=>{
+    const o = document.createElement('option');
+    o.value = d.date;
+    o.textContent = d.date.replace(/-/g,'.') + ' ' + (d.weekday || '');
+    datePick.appendChild(o);
+  });
+  datePick.value = initial.date;
+
+  function renderTabs(){
+    const list = [{key:'lead', name:'今日要点'}].concat(current.sections.map(s=>({key:s.key, name:s.name})));
+    tabsEl.innerHTML = '';
+    list.forEach(t=>{
+      const b = document.createElement('button');
+      b.textContent = t.name;
+      b.dataset.k = t.key;
+      if(t.key === active) b.classList.add('on');
+      b.onclick = ()=>{ active = t.key; renderTabs(); renderPanels(); };
+      tabsEl.appendChild(b);
+    });
+  }
+
+  function esc(s){
+    return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  }
+
+  function itemHTML(it, idx, color){
+    return '<article class="item">'
+      + '<div class="top"><span class="num" style="background:'+color+'">'+(idx+1)+'</span>'
+      + '<h3>'+esc(it.t)+'</h3></div>'
+      + '<p>'+esc(it.d)+'</p>'
+      + '<div class="src"><a href="'+esc(it.u)+'" target="_blank" rel="noopener">'+(it.s?esc(it.s)+' ↗':'原文 ↗')+'</a></div>'
+      + '</article>';
+  }
+
+  function renderPanels(){
+    let html = '';
+
+    if(active === 'lead'){
+      html += '<section class="panel on">';
+      if(current.leads && current.leads.length){
+        html += '<div class="lead"><h2>今日三条主线</h2>';
+        current.leads.forEach((l,i)=>{
+          html += '<div class="k"><span class="kn">'+(i+1)+'</span><div class="kt">'+l.k+'</div></div>';
+        });
+        html += '</div>';
+      }
+      html += '<div class="glance">';
+      current.sections.forEach(s=>{
+        html += '<div class="gl"><div class="gt"><i style="background:'+s.color+'"></i>'+esc(s.name)+'</div><ul>';
+        s.items.slice(0,3).forEach(it=>{ html += '<li>'+esc(it.t)+'</li>'; });
+        html += '</ul></div>';
+      });
+      html += '</div></section>';
+    } else {
+      const s = current.sections.find(x=>x.key===active);
+      if(s){
+        html += '<section class="panel on">';
+        html += '<div class="sechead"><span class="bar" style="background:'+s.color+'"></span><h2>'+esc(s.name)+'</h2><span class="cnt">'+s.items.length+' 条</span></div>';
+        s.items.forEach((it,i)=>{ html += itemHTML(it,i,s.color); });
+        html += '</section>';
+      }
+    }
+    panelsEl.innerHTML = html;
+  }
+
+  function render(){
+    stampEl.textContent = current.stamp || (current.date + ' ' + (current.weekday||''));
+    if(active !== 'lead' && !current.sections.some(s=>s.key===active)) active = 'lead';
+    renderTabs();
+    renderPanels();
+  }
+
+  async function switchDay(date){
+    if(date === current.date){ return; }
+    panelsEl.innerHTML = '<div class="empty">加载中…</div>';
+    try{
+      const d = await loadDay(date);
+      current = d;
+      active = 'lead';
+      render();
+      window.scrollTo({top:0,behavior:'smooth'});
+    }catch(e){
+      panelsEl.innerHTML = '<div class="empty">该日期数据加载失败，请检查网络后重试。</div>';
+      datePick.value = current.date;
+    }
+  }
+
+  datePick.onchange = ()=>{ switchDay(datePick.value); };
+  render();
+}
+
+/* ---------- 数据加载 ---------- */
+const dayCache = new Map();
+
+async function fetchJSON(url){
+  const r = await fetch(url, { cache: 'no-store' });
+  if(!r.ok) throw new Error('HTTP ' + r.status);
+  return r.json();
+}
+
+async function loadDay(date){
+  if(dayCache.has(date)) return dayCache.get(date);
+  const d = await fetchJSON('data/days/' + date + '.json');
+  dayCache.set(date, d);
+  return d;
+}
+
+(async function(){
+  const panelsEl = document.getElementById('panels');
+  try{
+    const idx = await fetchJSON('data/index.json');
+    const meta = Array.isArray(idx.days) ? idx.days : [];
+    if(!meta.length) throw new Error('empty index');
+    const latest = await loadDay(meta[0].date);
+    boot(meta, latest);
+  }catch(e){
+    panelsEl.innerHTML = '<div class="empty">数据加载失败，请刷新页面重试。</div>';
+  }
+})();
+</script>
+</body>
+</html>
