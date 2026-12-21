@@ -1,9 +1,10 @@
 name: Foresight 要闻 · 每日自动生成
 
-# 北京时间工作日 12:30 = UTC 04:30（DeepSeek 空闲时段，半价；A股上午已收盘，财经数据完整）
+# 触发方式：外部定时器 —— Cloudflare Worker `foresight-daily-cron`
+# 每个工作日北京时间 12:30（UTC 04:30）由它调用 workflow_dispatch 派单。
+# 2026-12-21 起不再使用 GitHub 原生 schedule：本仓库的 schedule 自 12-18 建立以来一次都没触发过
+# （GitHub 官方口径为 best-effort，高负载会延迟甚至丢弃），改由外部分钟级 cron 兜住。
 on:
-  schedule:
-    - cron: '30 4 * * 1-5'
   workflow_dispatch:
 
 permissions:
