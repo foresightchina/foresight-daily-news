@@ -387,6 +387,22 @@ async function main() {
   const { date, weekday, hhmm } = bjNow();
   const cands = {};
   for (const s of SECTIONS) cands[s.key] = await collect(s, report);
+  // 跨板块按 URL 去重：同一篇文章只留在最靠前的板块（world→china→finance→oil→coke）。
+  // 板块内去重挡不住跨板块撞链；2026-12-22 实测：隆众能化早读同时进了 oil 与 coke，
+  // 模型各选一次（下标不同但 URL 相同），apply-day 的「50 条独立链接」校验让整期作废。
+  const seenUrl = new Set();
+  for (const s of SECTIONS) {
+    const before = cands[s.key].length;
+    cands[s.key] = cands[s.key].filter((c) => {
+      const u = String(c.u || "").trim();
+      if (!u) return true;
+      if (seenUrl.has(u)) return false;
+      seenUrl.add(u);
+      return true;
+    });
+    const dropped = before - cands[s.key].length;
+    if (dropped) report.push(`${s.key}: 跨板块去重移除 ${dropped} 条`);
+  }
   const facts = await marketFacts(report);
   const material = await cokeMaterial(cands.coke, report);
 
