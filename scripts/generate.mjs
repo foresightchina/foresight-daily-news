@@ -42,12 +42,12 @@ const system = `你是大宗商品与宏观研究员，为一位做大宗贸易�
 2. 每条必须写候选下标 i（0 起）。标题默认沿用候选标题，不要空话套话；确需精简时才写 "t"（≤90 字）。
 3. "d" 只写 1 句因果或影响判断（≤55 字），不复述标题；与大宗商品无关联就写"无直接传导"，信息不足写"暂无公开信源"。绝不编造。
 4. 优先选日期为今日或昨日的条目；标注"日期不详"的可选，但不得选明显过期事件。
-5. 每条判断尽量含具体数字；同一候选下标全站只能用一次（50 条不重复）。
+5. 每条判断尽量含具体数字；同一候选下标全站只能用一次，且 50 条的 URL 全站不得重复（跨板块同题材也不行）。
 6. 石油板块优先原油/成品油/OPEC/EIA；石油焦板块优先石油焦/煅烧焦/焦价，负极/石墨补位但尽量≤3 条。
 7. 三条主线正文须含具体数字与因果链（70–110 字），小标题 ≤12 字。
 8. 只输出 JSON，不要任何解释文字、不要 markdown 代码围栏。`;
 
-function buildPrompt(keys, withLeads) {
+function buildPrompt(keys, withLeads, note = "") {
   const blocks = [];
   for (const k of keys) {
     const arr = brief.sections[k] || [];
@@ -77,7 +77,7 @@ ${blocks.join("\n")}
   "picks": {
 ${keys.map((k) => `    "${k}": [{"i": 候选下标0-23, "d": "≤55字因果判断"}, …共10条]`).join(",\n")}
   }
-}`;
+}${note}`;
 }
 
 function parseJSON(s) {
@@ -141,6 +141,63 @@ for (const keys of chunks) {
     console.error(`GEN FAIL: ${keys.join("+")} 两批均未成功，终止`);
     process.exit(1);
   }
+}
+
+// ---- URL 查重兜底（2026-12-22 加）----
+// brief 里没有 URL，单靠提示词约束不可靠；这里用 collect 写下的完整候选把 (板块, 下标) 映射回 URL。
+// 发现跨板块重复时，只重跑冲突所在板块（最多两轮），把冲突下标明确告诉模型避开；仍冲突就终止，不写盘。
+let candUrls = null;
+try {
+  const cj = JSON.parse(fs.readFileSync(path.join(ROOT, "work", `candidates-${date}.json`), "utf8"));
+  candUrls = Object.fromEntries(Object.keys(cj.sections || {}).map((k) => [k, (cj.sections[k] || []).map((c) => String(c.u || "").trim())]));
+} catch { /* 没有完整候选就不查重，交给 apply-day 兜底 */ }
+
+function findDupUrl(picks) {
+  if (!candUrls) return null;
+  const seen = new Map();
+  for (const [k, arr] of Object.entries(picks || {})) {
+    for (let j = 0; j < (arr || []).length; j++) {
+      const pk = arr[j];
+      const u = pk && candUrls[k] ? candUrls[k][pk.i] : "";
+      if (!u) continue;
+      if (seen.has(u)) return { first: seen.get(u), second: { key: k, idx: j, i: pk.i }, u };
+      seen.set(u, { key: k, idx: j, i: pk.i });
+    }
+  }
+  return null;
+}
+
+for (let fix = 0; fix < 2; fix++) {
+  const dup = findDupUrl(merged.picks);
+  if (!dup) break;
+  const k = dup.second.key;
+  console.error(`跨板块重复链接：${dup.first.key}[${dup.first.idx}] 与 ${k}[${dup.second.idx}] 同一 URL（${dup.u.slice(0, 60)}），重跑 ${k} 板块`);
+  const withLeads = k === "coke";
+  const note = `\n\n【查重修正】${k} 板块的下标 ${dup.second.i} 与其它板块已选条目是同一篇文章（URL 相同），请勿再选。请重新给出 ${k} 的 10 条 picks${withLeads ? "与三条主线" : ""}，输出同样的 JSON 结构。`;
+  let fixed = null;
+  for (let attempt = 0; attempt < 2 && !fixed; attempt++) {
+    try {
+      const { content, usage } = await ask(system, buildPrompt([k], withLeads, note), attempt === 0 ? 6000 : 10000);
+      usageTotal.prompt_tokens += usage.prompt_tokens || 0;
+      usageTotal.completion_tokens += usage.completion_tokens || 0;
+      const parsed = parseJSON(content);
+      if (!parsed?.picks?.[k] || parsed.picks[k].length !== 10) { await sleep(600); continue; }
+      fixed = parsed;
+      console.log(`${k}: 查重修正 OK, out=${usage.completion_tokens || 0} tokens`);
+    } catch (e) {
+      console.error(`${k} 查重修正第${attempt + 1}次失败: ${String(e.message || e).slice(0, 100)}`);
+      await sleep(800);
+    }
+  }
+  if (!fixed) { console.error(`GEN FAIL: ${k} 板块跨板块重复链接两次修正均未成功`); process.exit(1); }
+  merged.picks[k] = fixed.picks[k];
+  if (withLeads && Array.isArray(fixed.leads) && fixed.leads.length) merged.leads = fixed.leads;
+  if (fixed.stamp) merged.stamp = fixed.stamp;
+}
+const leftover = findDupUrl(merged.picks);
+if (leftover) {
+  console.error(`GEN FAIL: 仍有跨板块重复链接（${leftover.first.key}[${leftover.first.idx}] 与 ${leftover.second.key}[${leftover.second.idx}]）`);
+  process.exit(1);
 }
 
 const planFile = path.join(ROOT, "work", `plan-${date}.json`);
