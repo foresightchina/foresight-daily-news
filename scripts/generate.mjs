@@ -88,6 +88,18 @@ function parseJSON(s) {
   return JSON.parse(t.slice(a, b + 1));
 }
 
+// 模型偶尔少数/多数一条：多给的截到 10 条（apply-day 要求每个板块恰好 10 条），少给由调用方判不完整重试。
+// 2026-12-22 实测：oil 候选只剩 16 条时模型给了 11 条 picks，旧校验只拦「<8」导致整期作废。
+function normalizePicks(parsed) {
+  const picks = parsed && parsed.picks;
+  if (picks && typeof picks === "object") {
+    for (const k of Object.keys(picks)) {
+      if (Array.isArray(picks[k]) && picks[k].length > 10) picks[k] = picks[k].slice(0, 10);
+    }
+  }
+  return parsed;
+}
+
 async function ask(system, user, maxTokens) {
   const r = await fetch(API, {
     method: "POST",
@@ -119,10 +131,11 @@ for (const keys of chunks) {
       const { content, usage } = await ask(system, buildPrompt(keys, withLeads), attempt === 0 ? 6000 : 10000);
       usageTotal.prompt_tokens += usage.prompt_tokens || 0;
       usageTotal.completion_tokens += usage.completion_tokens || 0;
-      parsed = parseJSON(content);
-      const short = keys.filter((k) => k !== "coke" && (parsed?.picks?.[k]?.length || 0) < 8);
-      if (short.length) {
-        console.error(`${keys.join("+")} 不完整(${keys.map((k) => (parsed?.picks?.[k]?.length || 0)).join("/")})，重试`);
+      parsed = normalizePicks(parseJSON(content));
+      const short = keys.filter((k) => (parsed?.picks?.[k]?.length || 0) < 10);
+      const badLeads = withLeads && (!Array.isArray(parsed?.leads) || parsed.leads.length !== 3);
+      if (short.length || badLeads) {
+        console.error(`${keys.join("+")} 不完整(${keys.map((k) => (parsed?.picks?.[k]?.length || 0)).join("/")}${withLeads ? `, leads=${parsed?.leads?.length || 0}` : ""})，重试`);
         parsed = null;
         await sleep(600);
         continue;
@@ -180,8 +193,8 @@ for (let fix = 0; fix < 2; fix++) {
       const { content, usage } = await ask(system, buildPrompt([k], withLeads, note), attempt === 0 ? 6000 : 10000);
       usageTotal.prompt_tokens += usage.prompt_tokens || 0;
       usageTotal.completion_tokens += usage.completion_tokens || 0;
-      const parsed = parseJSON(content);
-      if (!parsed?.picks?.[k] || parsed.picks[k].length !== 10) { await sleep(600); continue; }
+      const parsed = normalizePicks(parseJSON(content));
+      if (!parsed?.picks?.[k] || parsed.picks[k].length < 10) { await sleep(600); continue; }
       fixed = parsed;
       console.log(`${k}: 查重修正 OK, out=${usage.completion_tokens || 0} tokens`);
     } catch (e) {
