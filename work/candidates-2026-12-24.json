@@ -1,0 +1,788 @@
+{
+  "date": "2026-12-24",
+  "weekday": "周四",
+  "hhmm": "12:30",
+  "generatedAt": "2026-12-24T04:30:46.016Z",
+  "counts": {
+    "world": 24,
+    "china": 24,
+    "finance": 24,
+    "oil": 24,
+    "coke": 24
+  },
+  "facts": [
+    "上证指数 3574.93 点，涨跌幅 -0.1%（-3.7 点）",
+    "深证成指 10458.79 点，涨跌幅 0.21%（+21.5 点）",
+    "创业板指 2229.49 点，涨跌幅 0.1%（+2.16 点）",
+    "WTI原油 80.80 美元/桶，较前收盘 -0.61%（12:30:40 北京时间）",
+    "布伦特原油 87.76 美元/桶，较前收盘 -0.78%（12:30:41 北京时间）"
+  ],
+  "material": [],
+  "sections": {
+    "world": [
+      {
+        "t": "联大任命联合国副秘书长波拉德为代理秘书长",
+        "u": "https://www.news.cn/world/20261224/d5658de6f8eb4057b12a90d79b59e5c1/c.html",
+        "s": "新华网·国际",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "美国11月个人消费支出价格指数涨幅维持在高位",
+        "u": "https://www.news.cn/world/20261224/84ad3ef9ef964c3aa72f31f178916bf5/c.html",
+        "s": "新华网·国际",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "俄罗斯宣布24日至26日特别军事行动全线临时停火",
+        "u": "https://www.news.cn/world/20261224/c218e6140a934d2ba1b5c4f939fb1fac/c.html",
+        "s": "新华网·国际",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "伊朗革命卫队称两艘油轮在霍尔木兹海峡触雷爆炸",
+        "u": "https://www.news.cn/world/20261224/f1ba707a8f4e46ae953182f524a5ae61/c.html",
+        "s": "新华网·国际",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "日本执政阵营强推削减议席相关法案引担忧",
+        "u": "https://www.news.cn/world/20261224/a26a9ff0eb7744b8b69ae552cb36caeb/c.html",
+        "s": "新华网·国际",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "科威特挫败两起恐怖袭击图谋",
+        "u": "https://news.sina.com.cn/w/2026-12-24/doc-inkfezpy1305993.shtml",
+        "s": "新浪·国际",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "特朗普与以色列新总理会面，艾森科特打小抄、说不上话、衣服皱巴，让以色列人三连破防",
+        "u": "https://news.sina.com.cn/w/2026-12-24/doc-inkfezqr7635512.shtml",
+        "s": "新浪·国际",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "日本网络出现“我不支持高市，高市是二战后最差首相”接龙，奈良美智等名人参与",
+        "u": "https://news.sina.com.cn/w/2026-12-24/doc-inkfevft6364536.shtml",
+        "s": "新浪·国际",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "牛新春：内塔尼亚胡下台，中东麻烦还在",
+        "u": "https://news.sina.com.cn/w/2026-12-24/doc-inkfeqyn7465128.shtml",
+        "s": "新浪·国际",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "公款打球风波冲击日本自民党，涉丑闻两名成员道歉并辞职",
+        "u": "https://news.sina.com.cn/w/2026-12-24/doc-inkfeqyn7457413.shtml",
+        "s": "新浪·国际",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "伊朗高官：将对敌人实施“痛到骨子里的复仇”",
+        "u": "https://news.sina.com.cn/w/2026-12-24/doc-inkfeqye1272653.shtml",
+        "s": "新浪·国际",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "艾森科特面见特朗普，内塔尼亚胡隔空“开火”，以色列内斗外溢至华盛顿",
+        "u": "https://news.sina.com.cn/w/2026-12-24/doc-inkfeqxv6376127.shtml",
+        "s": "新浪·国际",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "美国“战争部”高调感谢马斯克，美国网民炸锅",
+        "u": "https://news.sina.com.cn/w/2026-12-24/doc-inkfciem6682945.shtml",
+        "s": "新浪·国际",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "伊朗称两艘油轮在霍尔木兹海峡触雷起火",
+        "u": "https://news.sina.com.cn/w/2026-12-24/doc-inkfekrx6455502.shtml",
+        "s": "新浪·国际",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "联合国大会通过决议 任命波拉德为代理秘书长",
+        "u": "https://news.sina.com.cn/w/2026-12-24/doc-inkfeksv7198644.shtml",
+        "s": "新浪·国际",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "联合国大会任命凯瑟琳·波拉德为代理秘书长，波拉德成为“首位领导联合国的女性”",
+        "u": "https://www.chinanews.com.cn/gj/2026/12-24/10753894.shtml",
+        "s": "中国新闻网·国际",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "列国鉴丨年终观察：欧洲多国选举如何影响欧盟棋盘",
+        "u": "https://www.news.cn/world/20261223/0cc6b79d3d124ea088c755c6fcf4c485/c.html",
+        "s": "新华网·国际",
+        "d": "2026-12-23"
+      },
+      {
+        "t": "俄方：若乌方违反节日停火，俄将作“大规模回应”",
+        "u": "https://www.news.cn/world/20261223/818f3a9712b9481e8a8fa95bba65dfc7/c.html",
+        "s": "新华网·国际",
+        "d": "2026-12-23"
+      },
+      {
+        "t": "国际观察丨艾森科特首访美国，美以关系如何调整",
+        "u": "https://www.news.cn/world/20261223/5514ec49ec3a470b9b036d3107d158a9/c.html",
+        "s": "新华网·国际",
+        "d": "2026-12-23"
+      },
+      {
+        "t": "中东战地手记丨政府更迭，以色列阿拉伯人陷入新困境",
+        "u": "https://www.news.cn/world/20261223/13f1c531a28d4db096a38a6688228ac9/c.html",
+        "s": "新华网·国际",
+        "d": "2026-12-23"
+      },
+      {
+        "t": "欧盟向匈牙利拨付约100亿欧元解冻资金",
+        "u": "https://www.news.cn/world/20261223/badd6d3f8ff548918f91c2331f61c1e2/c.html",
+        "s": "新华网·国际",
+        "d": "2026-12-23"
+      },
+      {
+        "t": "限期两月离境 美国拟驱逐无绿卡索马里难民",
+        "u": "https://www.news.cn/world/20261223/ddce693d9ce4421f8058bdb31883319e/c.html",
+        "s": "新华网·国际",
+        "d": "2026-12-23"
+      },
+      {
+        "t": "伊朗称将对美在伊拉克袭击伊朗公民行为作出回应",
+        "u": "https://www.news.cn/world/20261223/678bdf41e8b44591a4abfaf0810eb3a7/c.html",
+        "s": "新华网·国际",
+        "d": "2026-12-23"
+      },
+      {
+        "t": "特朗普会见以色列新总理 称目前无对伊朗军事计划",
+        "u": "https://www.news.cn/world/20261223/cf05a3fa8c6a4f5ab1dcccb247519036/c.html",
+        "s": "新华网·国际",
+        "d": "2026-12-23"
+      }
+    ],
+    "china": [
+      {
+        "t": "中国商务部发布《2026年美国履行世贸组织规则义务情况报告》 中国商务部发布《2026年美国履行世贸组织规则义务情况报告》",
+        "u": "https://www.chinanews.com.cn/cj/2026/12-24/10753991.shtml",
+        "s": "中国新闻网·国内",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "今年以来消费品以旧换新政策惠及超3亿人次 今年以来消费品以旧换新政策惠及超3亿人次",
+        "u": "https://www.chinanews.com.cn/cj/2026/12-24/10754002.shtml",
+        "s": "中国新闻网·国内",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "落实好五年规划 开创高质量发展新局面——习近平主席重要讲话凝聚香港各界奋进力量",
+        "u": "http://www.xinhuanet.com/politics/leaders/20261222/545179de0d684a458954e41e1133ef98/c.html",
+        "s": "国家发展改革委",
+        "d": "2026-12-22"
+      },
+      {
+        "t": "中共中央政治局常务委员会召开会议 研究部署甘肃会宁抗震救灾工作 中共中央总书记习近平主持会议",
+        "u": "https://www.news.cn/politics/leaders/20261222/d3cb20e0d3bd4c91a34f7a723e5473d8/c.html",
+        "s": "国家发展改革委",
+        "d": "2026-12-22"
+      },
+      {
+        "t": "中国海军辽宁舰编队完成远海实战化训练 拓展长周期部署纪录",
+        "u": "https://www.chinanews.com.cn/gn/2026/12-21/10752386.shtml",
+        "s": "中国新闻网·国内",
+        "d": "2026-12-21"
+      },
+      {
+        "t": "新华述评丨增长新引擎 转型如何蓄动能——学习领会中央经济工作会议精神述评之二",
+        "u": "https://www.news.cn/politics/20261221/377c1b466c18449fa1ad3c3174236469/c.html",
+        "s": "新华网·时政",
+        "d": "2026-12-21"
+      },
+      {
+        "t": "文津说事｜一严到底，让舌尖安全监管真正全程在线",
+        "u": "https://www.news.cn/politics/20261221/6dd5417da03b4de584cdeaea45aa31d1/c.html",
+        "s": "新华网·时政",
+        "d": "2026-12-21"
+      },
+      {
+        "t": "中巴经济走廊联合合作委员会第十五次会议成功召开",
+        "u": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261222_1410778.html",
+        "s": "国家发展改革委",
+        "d": null
+      },
+      {
+        "t": "郑栅洁主任主持召开民营企业座谈会 围绕落实中央经济工作会议决策部署、推动经济持续向新向优...",
+        "u": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261221_1410749.html",
+        "s": "国家发展改革委",
+        "d": null
+      },
+      {
+        "t": "国家发展改革委召开长江经济带发展重大项目谋划储备工作部署会",
+        "u": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261218_1410714.html",
+        "s": "国家发展改革委",
+        "d": null
+      },
+      {
+        "t": "2026年12月10日国内成品油价格不作调整",
+        "u": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261210_1410525.html",
+        "s": "国家发展改革委",
+        "d": null
+      },
+      {
+        "t": "支持澳门全面参与和助力“一带一路”建设第八次联席会议在北京召开",
+        "u": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261210_1410518.html",
+        "s": "国家发展改革委",
+        "d": null
+      },
+      {
+        "t": "昆山深化两岸产业合作试验区部省际联席会议第十四次会议在北京召开",
+        "u": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261207_1410448.html",
+        "s": "国家发展改革委",
+        "d": null
+      },
+      {
+        "t": "李强将出席澜沧江－湄公河合作第五次领导人会议",
+        "u": "https://www.gov.cn/yaowen/liebiao/202612/content_7089564.htm",
+        "s": "国家发展改革委",
+        "d": null
+      },
+      {
+        "t": "关于核发核电零碳电力证书的通知",
+        "u": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/t20261217_1410679.html",
+        "s": "国家发展改革委",
+        "d": null
+      },
+      {
+        "t": "关于印发《虚拟电厂参与电力市场交易工作指引》的通知",
+        "u": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/t20261201_1409186.html",
+        "s": "国家发展改革委",
+        "d": null
+      },
+      {
+        "t": "关于发布对外投资管理办法配套格式文本(2026年版)的通知",
+        "u": "https://www.ndrc.gov.cn/xwdt/tzgg/202611/t20261126_1409103.html",
+        "s": "国家发展改革委",
+        "d": null
+      },
+      {
+        "t": "2027年粮食进口关税配额申请企业信息公示",
+        "u": "https://www.ndrc.gov.cn/xwdt/tzgg/202611/t20261120_1408996.html",
+        "s": "国家发展改革委",
+        "d": null
+      },
+      {
+        "t": "国家发展改革委向民企推介46个项目 涉农业 能源等类型",
+        "u": "https://www.ndrc.gov.cn/xwdt/spfg/mtjj/202612/t20261207_1410443.html",
+        "s": "国家发展改革委",
+        "d": null
+      },
+      {
+        "t": "奋力开创能源强国建设新局面 以优异成绩迎接党的二十一大胜利召开——2027年全国能源工作会议...",
+        "u": "https://www.ndrc.gov.cn/fzggw/wld/zsj/zyhd/202612/t20261222_1410753.html",
+        "s": "国家发展改革委",
+        "d": null
+      },
+      {
+        "t": "国家发展改革委民营局围绕基础设施、制造业、服务业等领域向民营企业公开推介第五批46个投资项目",
+        "u": "https://www.ndrc.gov.cn/fzggw/jgsj/myj/myjjfzj/202612/t20261223_1410801.html",
+        "s": "国家发展改革委",
+        "d": null
+      },
+      {
+        "t": "国家发展改革委组织召开2027年春运工作预备会议",
+        "u": "https://www.ndrc.gov.cn/xwdt/dt/sjdt/202612/t20261208_1410459.html",
+        "s": "国家发展改革委",
+        "d": null
+      },
+      {
+        "t": "国家发展改革委民营局围绕农业、基础设施等领域向民营企业公开推介46个投资项目",
+        "u": "https://www.ndrc.gov.cn/fzggw/jgsj/myj/myjjfzj/202612/t20261203_1409250.html",
+        "s": "国家发展改革委",
+        "d": null
+      },
+      {
+        "t": "宁夏回族自治区发展改革委组织召开2027年电力市场建设工作会议",
+        "u": "https://www.ndrc.gov.cn/xwdt/dt/dfdt/202612/t20261221_1410732.html",
+        "s": "国家发展改革委",
+        "d": null
+      }
+    ],
+    "finance": [
+      {
+        "t": "机构：A股市场底部信号正在逐步积累，沪深300ETF华泰柏瑞（510300）配置价值备受资金关注",
+        "u": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffund%2Fjjh%2F2026-12-24%2Fdoc-inkfezpy1304465.shtml",
+        "s": "新浪财经·滚动",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "建议收藏！黄金2027年展望",
+        "u": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fmarketresearch%2F2026-12-24%2Fdoc-inkfezqr7678960.shtml",
+        "s": "新浪财经·滚动",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "日本政府下一财年拟维持约1万亿美元国债发行规模，微调短债结构并大幅扩容散户额度",
+        "u": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-24%2Fdoc-inkfezqr7666807.shtml",
+        "s": "新浪财经·滚动",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "金价从3580反弹，银行却在等美联储：4500到5000的路还有多远？",
+        "u": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Fforex%2Fhbfx%2F2026-12-24%2Fdoc-inkfezqp7057478.shtml",
+        "s": "新浪财经·滚动",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "特朗普再次炮轰美联储：是美国最大问题，加息举措很荒谬！",
+        "u": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Fforex%2Fforexinfo%2F2026-12-24%2Fdoc-inkfezqh7432585.shtml",
+        "s": "新浪财经·滚动",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "华尔街大行一致押注美联储1月加息，后续路径预期分歧巨大",
+        "u": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Fforex%2Fhbfx%2F2026-12-24%2Fdoc-inkfezqh7427720.shtml",
+        "s": "新浪财经·滚动",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "暴跌30%后，2027黄金能否绝地反击？美联储、央行购金与亚洲买盘的三重博弈",
+        "u": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Fforex%2Fhbfx%2F2026-12-24%2Fdoc-inkfezpr6291650.shtml",
+        "s": "新浪财经·滚动",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "逆变器欧洲出口狂飙35%！创业板电池ETF华宝（158078）标的指数冲高逾1%",
+        "u": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffund%2Fjjh%2F2026-12-24%2Fdoc-inkfevhk7511770.shtml",
+        "s": "新浪财经·滚动",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "年末逆回购攻略：12月30日跨元旦可计息4天，衔接短久期国债ETF做“第二笔投资”",
+        "u": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffund%2Fjjh%2F2026-12-24%2Fdoc-inkfevha1331681.shtml",
+        "s": "新浪财经·滚动",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "光大期货：12月24日有色金属日报",
+        "u": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-12-24%2Fdoc-inkfevhr7138475.shtml",
+        "s": "新浪财经·滚动",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "光大期货：12月24日软商品日报",
+        "u": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-12-24%2Fdoc-inkfevft6392283.shtml",
+        "s": "新浪财经·滚动",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "光大期货：12月24日农产品日报",
+        "u": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-12-24%2Fdoc-inkfevft6391884.shtml",
+        "s": "新浪财经·滚动",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "光大期货：12月24日能源化工日报",
+        "u": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-12-24%2Fdoc-inkfevft6391435.shtml",
+        "s": "新浪财经·滚动",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "光大期货：12月24日矿钢煤焦日报",
+        "u": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-12-24%2Fdoc-inkfevhr7136854.shtml",
+        "s": "新浪财经·滚动",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "光大期货：12月24日金融日报",
+        "u": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-12-24%2Fdoc-inkfevha1321505.shtml",
+        "s": "新浪财经·滚动",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "日本据悉拟将面向散户的国债发行额增逾一倍 以助缓解收益率上行压力",
+        "u": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-24%2Fdoc-inkfevhr7135648.shtml",
+        "s": "新浪财经·滚动",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "都快2027了，欧洲央行怎么还提醒“手头备些现金”？",
+        "u": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2026-12-24%2Fdoc-inkfevha1334584.shtml",
+        "s": "新浪财经·滚动",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "华泰期货：特朗普表态无意打击伊朗，油价大幅回落",
+        "u": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-12-24%2Fdoc-inkfevhr7133754.shtml",
+        "s": "新浪财经·滚动",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "华泰期货：双焦供应收缩支撑，盘面震荡上行",
+        "u": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-12-24%2Fdoc-inkfevft6387716.shtml",
+        "s": "新浪财经·滚动",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "华泰期货：持续去库使得锌成为偏强品种",
+        "u": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-12-24%2Fdoc-inkfevft6386884.shtml",
+        "s": "新浪财经·滚动",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "华泰期货：芯片政策反复博弈，市场震荡",
+        "u": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-12-24%2Fdoc-inkfevft6384880.shtml",
+        "s": "新浪财经·滚动",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "华泰期货：美国PCE数据升温 初请失业金人数不及预期",
+        "u": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-12-24%2Fdoc-inkfevhr7129686.shtml",
+        "s": "新浪财经·滚动",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "【主力动向】买不完，根本买不完！国债ETF招商(511580)连续18日揽入50亿，“长切短”进行时！",
+        "u": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffund%2Fjjh%2F2026-12-24%2Fdoc-inkfevhr7106736.shtml",
+        "s": "新浪财经·滚动",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "中信建投期货：12月24日能化早报",
+        "u": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2F2026-12-24%2Fdoc-inkfevhr7106078.shtml",
+        "s": "新浪财经·滚动",
+        "d": "2026-12-24"
+      }
+    ],
+    "oil": [
+      {
+        "t": "原油早间提示：中东局势风险担忧暂缓 油价有下跌空间（261224）",
+        "u": "https://nenghua.mysteel.com/a/26122408/452F06073AF5D4B6.html",
+        "s": "我的钢铁网·原油",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "[今日原油]：美伊冲突担忧缓和叠加美元走强，欧美原油期货下跌3%以上",
+        "u": "https://nenghua.mysteel.com/a/26122407/541CE9BCC51B4327.html",
+        "s": "我的钢铁网·原油",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "国际原油隔夜市场回顾（20261223）",
+        "u": "https://nenghua.mysteel.com/a/26122407/20A52E1223DFD73E.html",
+        "s": "我的钢铁网·原油",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "[今日早报]：周三国际原油价格下跌",
+        "u": "https://nenghua.mysteel.com/a/26122405/C71A375365170BD7.html",
+        "s": "我的钢铁网·原油",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "2026年12月23日山东市场进口原油到岸价格汇总",
+        "u": "https://nenghua.mysteel.com/a/26122408/6B6AC5B4691F5323.html",
+        "s": "我的钢铁网·原油",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "2026年12月23日山东市场进口DJENO原油价格行情",
+        "u": "https://nenghua.mysteel.com/a/26122408/7F4630C072648BEA.html",
+        "s": "我的钢铁网·原油",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "2026年12月23日山东市场进口OMAN原油价格行情",
+        "u": "https://nenghua.mysteel.com/a/26122408/87181C639664255A.html",
+        "s": "我的钢铁网·原油",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "2026年12月23日山东市场进口JS原油价格行情",
+        "u": "https://nenghua.mysteel.com/a/26122408/8DE7C24EB195DFCE.html",
+        "s": "我的钢铁网·原油",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "2026年12月23日山东市场进口TUPI原油价格行情",
+        "u": "https://nenghua.mysteel.com/a/26122408/0FDEA6F9290700DC.html",
+        "s": "我的钢铁网·原油",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "2026年12月23日山东市场进口ESPO原油价格行情",
+        "u": "https://nenghua.mysteel.com/a/26122408/F0A24BFB536A5240.html",
+        "s": "我的钢铁网·原油",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "12月23日主要指标原油品种综合变化率",
+        "u": "https://nenghua.mysteel.com/a/26122407/6C103B661517D36F.html",
+        "s": "我的钢铁网·原油",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "[成品油]：原油变化率负向波动 国内成品油限价将迎年内第八跌",
+        "u": "https://www.oilchem.net/26-1223-15-78f0d74800a62d88.html",
+        "s": "隆众资讯",
+        "d": "2026-12-23"
+      },
+      {
+        "t": "[原油]：海峡冲突升级，霍尔木兹原油通航量下滑近5成",
+        "u": "https://www.oilchem.net/26-1223-15-2d803938371806b3.html",
+        "s": "隆众资讯",
+        "d": "2026-12-23"
+      },
+      {
+        "t": "原油早间提示：美国方面表示暂无对伊行动计划 油价有下跌空间（261223）",
+        "u": "https://nenghua.mysteel.com/a/26122308/6B08E7ACE56492C9.html",
+        "s": "我的钢铁网·原油",
+        "d": "2026-12-23"
+      },
+      {
+        "t": "[今日原油]：中东紧张局势加剧，布伦特原油期货连续五个交易日上涨",
+        "u": "https://nenghua.mysteel.com/a/26122307/32C507B5F7F6A946.html",
+        "s": "我的钢铁网·原油",
+        "d": "2026-12-23"
+      },
+      {
+        "t": "国际原油隔夜市场回顾（20261222）",
+        "u": "https://nenghua.mysteel.com/a/26122307/281ECA35F809B682.html",
+        "s": "我的钢铁网·原油",
+        "d": "2026-12-23"
+      },
+      {
+        "t": "[今日早报]：周二国际原油价格上涨",
+        "u": "https://nenghua.mysteel.com/a/26122305/73DB7C9E508B7FE0.html",
+        "s": "我的钢铁网·原油",
+        "d": "2026-12-23"
+      },
+      {
+        "t": "[原油日评]：国际原油价格存下跌空间 个别主流油种现货升贴水下跌（20261223）",
+        "u": "https://nenghua.mysteel.com/a/26122315/114519146555E377.html",
+        "s": "我的钢铁网·原油",
+        "d": "2026-12-23"
+      },
+      {
+        "t": "2026年12月22日山东市场进口原油到岸价格汇总",
+        "u": "https://nenghua.mysteel.com/a/26122309/C7E749D78F9E3F6C.html",
+        "s": "我的钢铁网·原油",
+        "d": "2026-12-23"
+      },
+      {
+        "t": "2026年12月22日山东市场进口DJENO原油价格行情",
+        "u": "https://nenghua.mysteel.com/a/26122308/E6A88D49160219DC.html",
+        "s": "我的钢铁网·原油",
+        "d": "2026-12-23"
+      },
+      {
+        "t": "2026年12月22日山东市场进口OMAN原油价格行情",
+        "u": "https://nenghua.mysteel.com/a/26122308/E9A8C26C7F6C9339.html",
+        "s": "我的钢铁网·原油",
+        "d": "2026-12-23"
+      },
+      {
+        "t": "12月23日山东市场进口原油远期现货DES价格汇总",
+        "u": "https://nenghua.mysteel.com/a/26122315/E2AAEC014C0CB9CC.html",
+        "s": "我的钢铁网·原油",
+        "d": "2026-12-23"
+      },
+      {
+        "t": "12月23日山东市场进口ESPO原油远期现货DES价格行情",
+        "u": "https://nenghua.mysteel.com/a/26122315/0C1836D665259B1D.html",
+        "s": "我的钢铁网·原油",
+        "d": "2026-12-23"
+      },
+      {
+        "t": "12月23日山东市场进口TUPI原油远期现货DES价格行情",
+        "u": "https://nenghua.mysteel.com/a/26122315/D3863D46187F5B50.html",
+        "s": "我的钢铁网·原油",
+        "d": "2026-12-23"
+      }
+    ],
+    "coke": [
+      {
+        "t": "[石油焦]：12月23日全国各地区石油焦价格行情",
+        "u": "https://fjcl.mysteel.com/a/26122316/6D1DA9E560514530.html",
+        "s": "我的钢铁网·石油焦",
+        "d": "2026-12-23"
+      },
+      {
+        "t": "[石油焦]：12月22日全国各地区石油焦价格行情",
+        "u": "https://fjcl.mysteel.com/a/26122216/DB5EC675CB61B80E.html",
+        "s": "我的钢铁网·石油焦",
+        "d": "2026-12-22"
+      },
+      {
+        "t": "[石油焦]：12月21日全国各地区石油焦价格行情",
+        "u": "https://fjcl.mysteel.com/a/26122117/62B966C8363399C1.html",
+        "s": "我的钢铁网·石油焦",
+        "d": "2026-12-21"
+      },
+      {
+        "t": "[天然石墨]：河南洛阳月星天然石墨负极价格快讯",
+        "u": "https://fjcl.mysteel.com/a/26122409/12AFE616187405D6.html",
+        "s": "我的钢铁网·石油焦",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "[天然石墨]：内蒙古乌兰察布大盛石墨天然石墨负极价格快讯",
+        "u": "https://fjcl.mysteel.com/a/26122409/1B7050A427270775.html",
+        "s": "我的钢铁网·石油焦",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "[天然石墨]：青岛海达天然石墨负极价格快讯",
+        "u": "https://fjcl.mysteel.com/a/26122408/B719C810111FBAF3.html",
+        "s": "我的钢铁网·石油焦",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "[人造石墨]：江西紫宸人造石墨负极价格快讯",
+        "u": "https://fjcl.mysteel.com/a/26122409/3552658C3E3B60EF.html",
+        "s": "我的钢铁网·石油焦",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "[人造石墨]：江西正拓新能源人造石墨负极材料价格快讯",
+        "u": "https://fjcl.mysteel.com/a/26122409/E3261C6F5CD9E2CF.html",
+        "s": "我的钢铁网·石油焦",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "[人造石墨]：福建翔丰华人造石墨负极价格快讯",
+        "u": "https://fjcl.mysteel.com/a/26122409/FE04B59DFC1F2EC1.html",
+        "s": "我的钢铁网·石油焦",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "[中间相碳微球]：天津爱敏特中间相碳微球负极装置动态",
+        "u": "https://fjcl.mysteel.com/a/26122409/7A1C8749BFDE4F2F.html",
+        "s": "我的钢铁网·石油焦",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "[硅碳负极]：江西紫宸硅碳负极装置动态",
+        "u": "https://fjcl.mysteel.com/a/26122409/97F8F7519F4469B6.html",
+        "s": "我的钢铁网·石油焦",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "[硅氧负极]：上海杉杉硅氧负极装置动态",
+        "u": "https://fjcl.mysteel.com/a/26122409/C88D83153FC68029.html",
+        "s": "我的钢铁网·石油焦",
+        "d": "2026-12-24"
+      },
+      {
+        "t": "[人造石墨]：深圳斯诺人造石墨负极价格快讯",
+        "u": "https://fjcl.mysteel.com/a/26122309/7DA9B82D4FD56237.html",
+        "s": "我的钢铁网·石油焦",
+        "d": "2026-12-23"
+      },
+      {
+        "t": "[人造石墨]：广东凯金人造石墨负极装置动态",
+        "u": "https://fjcl.mysteel.com/a/26122309/7F7CB64DE2091F8D.html",
+        "s": "我的钢铁网·石油焦",
+        "d": "2026-12-23"
+      },
+      {
+        "t": "[人造石墨]：深圳瑞富特人造石墨负极价格快讯",
+        "u": "https://fjcl.mysteel.com/a/26122309/FDF0873778A66E38.html",
+        "s": "我的钢铁网·石油焦",
+        "d": "2026-12-23"
+      },
+      {
+        "t": "[中间相碳微球]：山东天安华力人造石墨负极价格快讯",
+        "u": "https://fjcl.mysteel.com/a/26122308/71916EA392486F67.html",
+        "s": "我的钢铁网·石油焦",
+        "d": "2026-12-23"
+      },
+      {
+        "t": "[硅碳负极]：江西正拓硅碳负极装置动态",
+        "u": "https://fjcl.mysteel.com/a/26122309/BBFDD4106A1BFBDE.html",
+        "s": "我的钢铁网·石油焦",
+        "d": "2026-12-23"
+      },
+      {
+        "t": "[硅碳负极]：深圳贝特瑞硅碳负极装置动态",
+        "u": "https://fjcl.mysteel.com/a/26122309/185D409F21C4F76C.html",
+        "s": "我的钢铁网·石油焦",
+        "d": "2026-12-23"
+      },
+      {
+        "t": "[人造石墨]：深圳金润人造石墨负极价格快讯",
+        "u": "https://fjcl.mysteel.com/a/26122209/D8F2140692B3D37F.html",
+        "s": "我的钢铁网·石油焦",
+        "d": "2026-12-22"
+      },
+      {
+        "t": "[人造石墨]：河北博路天成人造石墨负极价格快讯",
+        "u": "https://fjcl.mysteel.com/a/26122209/D63D90EEBAA64928.html",
+        "s": "我的钢铁网·石油焦",
+        "d": "2026-12-22"
+      },
+      {
+        "t": "[中间相碳微球]：常州中碳中间相碳微球负极价格快讯",
+        "u": "https://fjcl.mysteel.com/a/26122209/8E6682563F07ECA2.html",
+        "s": "我的钢铁网·石油焦",
+        "d": "2026-12-22"
+      },
+      {
+        "t": "[硅碳负极]：上海杉杉硅碳负极装置动态",
+        "u": "https://fjcl.mysteel.com/a/26122209/FE09DDCF906A7F46.html",
+        "s": "我的钢铁网·石油焦",
+        "d": "2026-12-22"
+      },
+      {
+        "t": "[硅氧负极]：山东胜华新材料硅氧负极装置动态",
+        "u": "https://fjcl.mysteel.com/a/26122209/0B212F246E61F3D3.html",
+        "s": "我的钢铁网·石油焦",
+        "d": "2026-12-22"
+      },
+      {
+        "t": "[装置动态]：凯金20万吨负极项目环评公示",
+        "u": "https://fjcl.mysteel.com/a/26122115/C7703247F36747AB.html",
+        "s": "我的钢铁网·石油焦",
+        "d": "2026-12-21"
+      }
+    ]
+  },
+  "report": [
+    "world/新华网·国际: OK 76条",
+    "world/新浪·国际: OK 27条",
+    "world/中国新闻网·国际: OK 40条",
+    "world: 剔除旧闻 30 条",
+    "china/中国新闻网·国内: OK 46条",
+    "china/新华网·时政: OK 83条",
+    "china/国家发展改革委: OK 125条",
+    "china/中国政府网: OK 21条",
+    "china/国家统计局: OK 5条",
+    "china: 剔除旧闻 65 条",
+    "finance/东方财富·财经: OK 102条",
+    "finance/新浪财经·滚动: OK 183条",
+    "finance/证券时报网: OK 150条",
+    "bing/原油 价格 布伦特: 0条",
+    "oil/隆众资讯: OK 48条",
+    "oil/我的钢铁网·原油: OK 117条",
+    "oil/我的钢铁网·能化: HTTP 403 987B",
+    "oil: 主题命中 103 条",
+    "oil: 剔除旧闻 53 条",
+    "bing/石油焦: 0条",
+    "bing/石油焦 价格 地炼: 0条",
+    "coke/隆众资讯: OK 49条",
+    "coke/同花顺·商品情报: OK 8条",
+    "coke/我的钢铁网·石油焦: OK 245条",
+    "coke: 主题命中 129 条",
+    "coke: 剔除旧闻 102 条",
+    "行情/东财: OK",
+    "行情/WTI原油: OK",
+    "行情/布伦特原油: OK",
+    "材料/我的钢铁网·石油焦: 0句",
+    "材料/我的钢铁网·石油焦: 0句",
+    "材料/我的钢铁网·石油焦: 0句",
+    "材料/我的钢铁网·石油焦: 0句"
+  ]
+}
